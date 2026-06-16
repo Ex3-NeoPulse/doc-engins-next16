@@ -1,0 +1,52 @@
+site_name: Next.js 16+ Documentation
+site_description: Comprehensive Next.js 16.2.6+ guide with Supabase, Stripe, and Tailwind CSS v4
+site_author: NeuralLink ecommerce team
+site_url: https://doc-engins-next16.example.com
+
+theme:
+  name: material
+  palette:
+    - scheme: light
+      primary: blue
+      accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - pymdownx.tasklist
+  - tables
+
+nav:
+  - Home: index.md
+  
+  - Getting Started:
+    - Overview: next16-overview.md
+    - Architecture Rules: architecture.md
+    - File Structure: file-structure.md
+  
+  - Styling:
+    - Tailwind CSS v4: tailwind-css-v4.md
+  
+  - Advanced:
+    - Proxy.ts Guide: proxy-ts.md
+    - Best Practices: best-practices.md
+  
+  - Integrations:
+    - Supabase Database: supabase-integration.md
+    - Stripe Payments: stripe-integration.md
+
+  - Troubleshooting:
+    - NextAuth CLIENT_FETCH_ERROR: nextauth-client-fetch-error.md
